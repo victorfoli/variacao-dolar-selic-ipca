@@ -1,0 +1,6 @@
+requests
+pandas
+pyarrow
+matplotlib
+psycopg2-binary
+python-dotenv
